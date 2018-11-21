@@ -1,5 +1,5 @@
 * [UPSimulator](https://github.com/quancs/UPSimulator/wiki)
-* [UPLanguage](#uplanguage)
+* [UPLanguage](https://github.com/quancs/UPSimulator/wiki/UPLanguage)
 * Simple Usages
   * [Get Started with UPSimulator](#required-environment)
   * [The code skeleton](#simple-usages)
