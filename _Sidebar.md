@@ -1,6 +1,6 @@
 * [UPSimulator](#upsimulator)
 * [UPLanguage](#uplanguage)
-* [Usages](#usages)
+* Usages
   * [Required Environment](#required-environment)
   * [Simple Usages](#simple-usages)
   * [Skin Membrane or Simulation Environment](#skin-membrane-or-simulation-environment)
