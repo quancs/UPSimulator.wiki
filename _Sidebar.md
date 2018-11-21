@@ -1,6 +1,6 @@
 * [UPSimulator](https://github.com/quancs/UPSimulator/wiki)
 * [UPLanguage](https://github.com/quancs/UPSimulator/wiki/UPLanguage)
-* Simple Usages
+* [Simple Usages](https://github.com/quancs/UPSimulator/wiki/Simple-Usages)
   * [Get Started with UPSimulator](#required-environment)
   * [The code skeleton](#simple-usages)
   * [Structure](#skin-membrane-or-simulation-environment)
