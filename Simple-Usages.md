@@ -1,4 +1,4 @@
-##### Get Started with UPSimulator
+# Get Started with UPSimulator
 Java 1.8+ is required to run UPSimulator.  
 Run this software by using
 
@@ -7,7 +7,7 @@ java -jar UPSimulator.jar
 ```
 or double click the UPSimulator.jar if you have linked jar file to JAVA.
 
-##### The code skeleton
+# The code skeleton
 ```
 // Membrane Class Definitions
 Membrane M{// A membrane class named M
@@ -32,7 +32,7 @@ Environment{// This is the skin membrane or environment
 }
 ```
 
-##### Structure
+# Structure
 **Cell-like**
 ```
 // Membrane Class Definitions
@@ -93,7 +93,7 @@ Environment{
 }
 ```
 
-##### Properties
+# Properties
 Syntax:<br>
 Property **name**=**value** (, **name**=**value**)*;
 
@@ -118,7 +118,7 @@ Environment{
 }
 ```
 
-##### Objects or Spikes
+# Objects or Spikes
 
 ```
 Membrane M{
@@ -137,7 +137,7 @@ Environment{
 ```
 
 
-##### Rules
+# Rules
 
 Syntax:
 
